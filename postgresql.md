@@ -2,22 +2,22 @@
 
 ## Stop immediately
 ```bash
-sudo systemctl stop postgresql
+systemctl stop postgresql
 ```
 
 ## Disable autostart on boot
 ```bash
-sudo systemctl disable postgresql
+systemctl disable postgresql
 ```
 
 ## Start manually when needed
 ```bash
-sudo systemctl start postgresql
+systemctl start postgresql
 ```
 
 ## Re-enable autostart
 ```bash
-sudo systemctl enable postgresql
+systemctl enable postgresql
 ```
 
 ## Check status
@@ -33,7 +33,7 @@ systemctl is-active postgresql
 
 ## change password in sql shell
 ```bash
-sudo systemctl enable postgresql
+systemctl enable postgresql
 ```
 
 ## Access PostgreSQL as the postgres user
