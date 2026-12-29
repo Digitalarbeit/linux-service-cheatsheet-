@@ -66,6 +66,7 @@ docker ps -a
 ## List all Docker images
 ```bash
 docker images
+docker compose ps
 ```
 
 ## Start containers with Compose
